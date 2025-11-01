@@ -1,0 +1,1 @@
+# jogosuper_trunfo2025.c
